@@ -132,7 +132,7 @@ components:
 
   schemas:
     domain_name:
-      description: Domain name labe
+      description: Domain name label
       type: string
       pattern: "^[a-z][a-z0-9\\-]+$"
       examples:
